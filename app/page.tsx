@@ -7,7 +7,7 @@ export default function Home() {
       {/* Hero Section */}
       <div className="container mx-auto px-4 py-16">
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6">Hackathon Boilerplate</h1>
+          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6">Hackathon Boilerplate for Vibe-Code-a-Thon</h1>
           <p className="text-xl text-gray-600 mb-8">
             A ready-to-use Next.js + Tailwind CSS starter for your next hackathon project. Start building amazing things
             in minutes!
